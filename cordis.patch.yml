@@ -1,0 +1,4 @@
+- insert:
+    - id: audit-workpaper-kit
+      name: audit-workpaper-kit
+      config: {}

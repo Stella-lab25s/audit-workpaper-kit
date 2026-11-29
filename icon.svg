@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Audit workpaper">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1F4E79"/>
+  <rect x="13" y="14" width="30" height="36" rx="3" fill="#FFFFFF" opacity="0.94"/>
+  <g stroke="#1F4E79" stroke-width="2.2" stroke-linecap="round" opacity="0.85">
+    <line x1="19" y1="22" x2="37" y2="22"/>
+    <line x1="19" y1="29" x2="33" y2="29"/>
+    <line x1="19" y1="36" x2="36" y2="36"/>
+    <line x1="19" y1="43" x2="29" y2="43"/>
+  </g>
+  <circle cx="43" cy="43" r="9.5" fill="none" stroke="#FFC72C" stroke-width="3.4"/>
+  <line x1="50" y1="50" x2="56" y2="56" stroke="#FFC72C" stroke-width="3.8" stroke-linecap="round"/>
+</svg>

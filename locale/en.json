@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Audit workpaper assistant",
+    "description": "Samples journal entries into a workpaper template and validates ledger data, with a stated reason per sample and a rule-plus-row reference per exception.",
+    "detail": "docs/DETAIL.md"
+  }
+}

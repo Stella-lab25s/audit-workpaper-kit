@@ -1,0 +1,28 @@
+{
+  "period": { "start": "2025-01-01", "end": "2025-12-31" },
+  "sample": {
+    "size": 25,
+    "amount_quantile": 0.90,
+    "key_accounts": ["1001", "1122", "2202", "6001"]
+  },
+  "columns": {
+    "voucher": "凭证号",
+    "date": "日期",
+    "account": "科目",
+    "summary": "摘要",
+    "debit": "借方",
+    "credit": "贷方",
+    "preparer": "制单人",
+    "reviewer": "审核人"
+  },
+  "keywords": ["调整", "冲销", "红字", "重分类", "暂估"],
+  "checks": {
+    "balance": true,
+    "required": true,
+    "period": true,
+    "duplicate": true,
+    "sod": true,
+    "outlier": true,
+    "coverage": true
+  }
+}

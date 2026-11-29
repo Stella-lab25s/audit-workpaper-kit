@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "审计底稿助手",
+    "description": "从序时账抽样并校验底稿：抽样给出理由，异常给出规则号与 Excel 行号，结果写回 Excel。",
+    "detail": "docs/DETAIL.md"
+  }
+}
