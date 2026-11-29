@@ -74,4 +74,4 @@
 
 中英文均可作为工作语言（英国学习生活 3 年，硕士全英文完成）。
 
-> 代码与文档：https://github.com/Stella-lab25s（含合成数据演示，不含任何客户信息）
+> 代码与文档：https://github.com/Stella-lab25s/audit-workpaper-kit（含合成数据演示，不含任何客户信息）
